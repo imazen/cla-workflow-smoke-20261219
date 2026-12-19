@@ -1,2 +1,3 @@
 Exercise first-time receipt archival for a previously signed contributor.
 Exercise the same contributor after a head update.
+Validate native GitHub status publication on a fresh head.
